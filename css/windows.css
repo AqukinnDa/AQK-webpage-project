@@ -1,0 +1,88 @@
+.infoBox {
+    max-width: 400px;
+    border: 1px solid rgba(0, 0, 0, 0.55);
+    border-radius: 8px;
+    margin: 1rem auto;
+    position: relative;
+    background:
+        linear-gradient(
+            115deg,
+            rgba(255, 255, 255, 0.55) 0%,
+            rgba(255, 255, 255, 0.15) 35%,
+            rgba(255, 255, 255, 0.05) 50%,
+            rgba(255, 255, 255, 0.35) 100%
+        ),
+        rgba(140, 190, 210, 0.45);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    box-shadow: 
+    inset 0 0 0 1px rgba(255, 255, 255, 0.55),
+    0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.infoHeader {   
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 8px;
+    cursor: pointer;
+    user-select: none;
+    touch-action: none;
+}
+
+.infoHeader h2 {
+    margin: 0;
+    padding-top: 5px;
+    font: 12px "Segoe UI", Tahoma, sans-serif;
+    color: #000;
+    text-shadow: 0 0 6px #fff, 0 0 3px #fff;
+    white-space: nowrap;
+    flex: 1;
+    text-align: left;
+    padding-left: 6px;
+}
+
+.infoHeader img{
+    width: 1.1rem;
+    height: auto;
+    padding: 2px;
+}
+
+.closeBtn {
+    width: 42px;
+    height: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.55);
+    border-top: none;
+    border-radius: 0 0 5px 5px;
+    color: #fff;
+    font: bold 12px "Segoe UI", Tahoma, sans-serif;
+    text-shadow: 0 0 4px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+    background: linear-gradient(to bottom, #e9a99a 0%, #d6624d 48%, #c4290f 52%, #e15a3c 100%);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+.closeBtn:hover {
+    background: linear-gradient(to bottom, #f4c0b4 0%, #e5806a 48%, #d9361a 52%, #f06a48 100%);
+}
+
+.closeBtn:active {
+    background: linear-gradient(to bottom, #b8442f 0%, #a52a12 48%, #8f1d08 52%, #b83a1c 100%);
+}
+
+.infoBody {
+    margin: 0 6px 6px;
+    padding: 0.4rem 0.6rem;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.infoBody p:first-child {
+    margin-top: 0;
+}
+
+.infoBody img {
+    max-width: 100%;
+    height: auto;
+}
+
