@@ -4,7 +4,7 @@ body {
 
 .homeScreen {
     margin: 0;
-    background-image: url(".../images/windows_vista_90.jpg");
+    background-image: url("../images/windows_vista_90.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
