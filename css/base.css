@@ -19,6 +19,7 @@ body {
     border: 1px solid rgba(0, 0, 0, 0.55);
     border-radius: 8px;
     margin: 1rem auto;
+    position: relative;
     background:
         linear-gradient(
             115deg,
@@ -42,6 +43,9 @@ body {
     justify-content: space-between;
     align-items: flex-start;
     padding: 0 8px;
+    cursor: pointer;
+    user-select: none;
+    touch-action: none;
 }
 
 .infoHeader h2 {
@@ -93,6 +97,11 @@ body {
 
 .infoBody p:first-child {
     margin-top: 0;
+}
+
+.infoBody img {
+    max-width: 100%;
+    height: auto;
 }
 
 .navBar {
