@@ -20,29 +20,47 @@
             </a>
         </h1>
 
-        <nav class="navBar">
-            <a href="index.html">Home</a>
-            <a href="pages/photos.html">Photos</a>
-            <a href="#">Projects</a>
-            <a href="pages/testimonial.html">Testimonials</a>
-            <a href="#">About Me</a>
-            <a href="#">Contact</a>
+        <nav class="desktopIcons" aria-label="Main">
+            <a class="desktopIcon" href="pages/testimonial.html" data-window="testimonialsWindow">
+                <img src="images/notepad_icon.png" alt="">
+                <span>Testimonials</span>
+            </a>
+            
+            <a class="desktopIcon" href="#" data-window="welcomeWindow">
+                <img src="images/notepad_icon.png" alt="">
+                <span>Website Project v0.1!</span>
+            </a>
         </nav>
     </header>
-    
-    <main>
-        <aside class="infoBox" id="welcomeBox">
-            <!--site version, little desc of what its abt-->
-            <header class="infoHeader">
-                <img src="images/notepad_icon.png" alt="icon">
-                <h2>Website Project v0.1! - notepad</h2>
-                <button class="closeBtn" type="button">X</button>
-            </header>
 
+    <main class="desktop">
+        <!--startup-->
+        <aside class="infoBox" id="welcomeWindow" aria-label="Welcome">
+            <header class="infoHeader">
+                <img src="images/notepad_icon.png" alt="">
+                <h2>Website Project v0.1! - notepad</h2>
+                <button class="closeBtn" type="button" aria-label="Close">X</button>
+            </header>
             <div class="infoBody">
                 <p>not sure how you found your way here!</p>
                 <p>this site is mostly a personal project to try and learn html and css... we'll see how far I can go with this!</p>
             </div>
+            <div class="resizeGrip" aria-hidden="true"></div>
+        </aside>
+
+        <!--testis hehe..-->
+        <aside class="infoBox hidden" id="testimonialsWindow" aria-label="Testimonials">
+            <header class="infoHeader">
+                <img src="images/notepad_icon.png" alt="">
+                <h2>untitled - notepad</h2>
+                <button class="closeBtn" type="button" aria-label="Close">X</button>
+            </header>
+            <div class="infoBody">
+                <p>“he’s so cool and good”</p>
+                <p>-my girlfriend</p>
+                <img src="images/herBposenasty.jpg" alt="photo of winking cat">
+            </div>
+            <div class="resizeGrip" aria-hidden="true"></div>
         </aside>
     </main>
 

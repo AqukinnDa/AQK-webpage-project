@@ -3,46 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Testimonials</title>
+    <meta name="description" content="Testimonials from people who know AQK.">
+    <title>Testimonials | AqukinnDa</title>
     <link href="../css/base.css" rel="stylesheet">
     <link href="../css/windows.css" rel="stylesheet">
     <link href="../css/nav.css" rel="stylesheet">
 </head>
-
 <body class="homeScreen">
+
     <header>
-        <div class="logo">
+        <h1 class="logo">
             <a href="../index.html">
                 <img src="../images/aqukinn_280x40.png" alt="AqukinnDa">
             </a>
-        </div>
+        </h1>
+
+        <nav class="desktopIcons" aria-label="Main">
+            <a class="desktopIcon" href="testimonial.html" data-window="testimonialsWindow">
+                <img src="../images/notepad_icon.png" alt="">
+                <span>Testimonials</span>
+            </a>
+        </nav>
     </header>
 
-    <nav class="navBar">
-        <a href="../index.html">Home</a>
-        <a href="photos.html">Photos</a>
-        <a href="#">Projects</a>
-        <a href="testimonial.html">Testimonials</a>
-        <a href="#">About Me</a>
-        <a href="#">Contact</a>
-    </nav>
-
-    <main>
-        <aside class="infoBox">
+    <main class="desktop">
+        <aside class="infoBox" id="testimonialsWindow" aria-label="Testimonials">
             <header class="infoHeader">
-                <img src="../images/notepad_icon.png">
+                <img src="../images/notepad_icon.png" alt="">
                 <h2>untitled - notepad</h2>
-                <button class="closeBtn">X</button>
+                <button class="closeBtn" type="button" aria-label="Close">X</button>
             </header>
-
             <div class="infoBody">
-                <p>“he’s so cool and good” </p>
+                <p>“he’s so cool and good”</p>
                 <p>-my girlfriend</p>
                 <img src="../images/herBposenasty.jpg" alt="photo of a winking cat">
             </div>
         </aside>
     </main>
-    
+
     <script src="../js/main.js"></script>
 </body>
 </html>

@@ -1,63 +1,46 @@
-.navBar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
+.desktopIcons {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    padding: 8px;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(auto-fill, 96px);
+    grid-auto-columns: 92px;
     gap: 4px;
-    min-height: 2.4rem;
-    margin: 1rem auto 0;
-    width: fit-content;
-    max-width: calc(100% - 16px);
-    padding: 3px 8px;
-    border: 1px solid rgba(0, 0, 0, 0.55);
-    border-radius: 8px;
-    background:
-        linear-gradient(
-            115deg,
-            rgba(255, 255, 255, 0.55) 0%,
-            rgba(255, 255, 255, 0.15) 35%,
-            rgba(255, 255, 255, 0.05) 50%,
-            rgba(255, 255, 255, 0.35) 100%
-        ),
-        rgba(140, 190, 210, 0.45);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
-    box-shadow:
-        inset 0 0 0 1px rgba(255, 255, 255, 0.55),
-        0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
-.navBar a {
-    padding: 0.3rem 0.8rem;
+.desktopIcon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 6px 4px;
     border: 1px solid transparent;
-    border-radius: 4px;
-    color: #000;
+    border-radius: 3px;
+    color: #fff;
     font-size: 12px;
+    text-align: center;
     text-decoration: none;
-    text-shadow: 0 0 6px #fff, 0 0 3px #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9), 0 0 4px rgba(0, 0, 0, 0.7);
 }
 
-.navBar a:hover {
-    background: linear-gradient(
-        to bottom,
-        rgba(255, 255, 255, 0.75) 0%,
-        rgba(255, 255, 255, 0.35) 48%,
-        rgba(190, 225, 245, 0.35) 52%,
-        rgba(255, 255, 255, 0.55) 100%
-    );
-    box-shadow:
-        0 0 0 1px rgba(0, 0, 0, 0.45),
-        inset 0 0 0 1px rgba(255, 255, 255, 0.7);
+.desktopIcon img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 4px;
 }
 
-.navBar a:active {
+.desktopIcon:hover,
+.desktopIcon:focus-visible,
+.desktopIcon[aria-current="page"] {
+    border-color: rgba(255, 255, 255, 0.6);
     background: linear-gradient(
         to bottom,
-        rgba(90, 150, 190, 0.55) 0%,
-        rgba(60, 120, 170, 0.5) 48%,
-        rgba(40, 100, 160, 0.55) 52%,
-        rgba(120, 185, 225, 0.6) 100%
+        rgba(255, 255, 255, 0.45) 0%,
+        rgba(255, 255, 255, 0.15) 48%,
+        rgba(160, 205, 235, 0.25) 52%,
+        rgba(255, 255, 255, 0.3) 100%
     );
-    box-shadow:
-        0 0 0 1px rgba(0, 0, 0, 0.6),
-        inset 0 1px 3px rgba(0, 0, 0, 0.35);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
 }

@@ -1,10 +1,16 @@
 /*ui box*/
 .infoBox {
-    max-width: 400px;
-    border: 1px solid var(--frameBorder);
+    position: absolute;
     border-radius: var(--radius);
-    margin: 1rem auto;
-    position: relative;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    max-width: 100%;
+    max-height: 80vh;
+    pointer-events: auto;
     background:
         linear-gradient(
             115deg,
@@ -50,6 +56,15 @@
     padding: 2px;
     pointer-events: none;
 }
+
+/*desk*/
+.desktop {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
 /*butt*/
 .closeBtn {
     width: 42px;
