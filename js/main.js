@@ -47,7 +47,7 @@ function makeDraggable(box, handle) {
     });
 }
 
-// Set up every window
+
 document.querySelectorAll(".infoBox").forEach(function (box) {
     makeDraggable(box, box.querySelector(".infoHeader"));
 
@@ -59,11 +59,10 @@ document.querySelectorAll(".infoBox").forEach(function (box) {
         bringToFront(box);
     });
 
-    // windows that start visible (the welcome window) get placed right away
+
     if (!box.classList.contains("hidden")) place(box);
 });
 
-// Icons open their window. With no matching window, the link works as normal.
 document.addEventListener("click", function (e) {
     const icon = e.target.closest("[data-window]");
     if (!icon) return;

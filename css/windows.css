@@ -105,3 +105,124 @@
     height: auto;
 }
 
+/*lock box stuff*/
+.infoBox.lockBox {
+    width: 380px;
+    height: auto;
+    min-height: 0;
+}
+
+.lockBody {
+    flex: 0 1 auto;
+    display: flex;
+    flex-direction: column;
+    margin: 0 6px 6px;
+    border: 1px solid var(--frameBorder);
+    background: #fff;
+    overflow: hidden;
+}
+
+.lockBody input {
+    padding: 4px 6px;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    border-radius: 2px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.lockButtons {
+    display: flex;
+    gap: 6px;
+}
+
+.lockBtn {
+    padding: 4px 14px;
+    border: 1px solid #707070;
+    border-radius: 3px;
+    background: linear-gradient(
+        to bottom, #f2f2f2 0%,
+        #d9f0fc 48%,
+        #bee6fd 52%,
+        #a7d9f5 100%
+        );
+}
+
+.lockTop {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 16px 22px;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+    background: linear-gradient(
+        115deg,
+        rgba(255, 255, 255, 0.22) 0%,
+        rgba(255, 255, 255, 0) 40%,
+        rgba(255, 255, 255, 0.12) 62%,
+        rgba(255, 255, 255, 0) 100%
+    ),
+    linear-gradient(to bottom, #2a636c 0%, #2f7a80 55%, #3f9a98 100%);
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.lockTop::after {
+    content: "locked";
+    position: absolute;
+    right: 8px;
+    bottom: -10px;
+    z-index: 0;
+    font-size: 52px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.14);
+    text-shadow: none;
+    pointer-events: none;
+}
+
+.lockTop img,
+.lockTop p {
+    position: relative;
+    z-index 1;
+}
+
+.lockTop img {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+}
+
+.lockTop p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.lockBottom {
+    display: grid;
+    gap: 8px;
+    padding: 12px 16px 14px;
+}
+
+.lockbottom p {
+    margin: 0;
+}
+
+.lockMessage {
+    min-height: 1.2em;
+    color: #a02020;
+    font-size: 12px;
+}
+
+.lockMessage:empty {
+    display: none;
+}
+
+.shake {
+    animation: shake 0.4s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-8px); }
+    40%, 80% { transform: translateX(8px); }
+}

@@ -21,14 +21,19 @@
         </h1>
 
         <nav class="desktopIcons" aria-label="Main">
+            <a class="desktopIcon" href="#" data-window="welcomeWindow">
+                <img src="images/notepad_icon.png" alt="">
+                <span>Website Project v0.1!</span>
+            </a>
+
             <a class="desktopIcon" href="pages/testimonial.html" data-window="testimonialsWindow">
                 <img src="images/notepad_icon.png" alt="">
                 <span>Testimonials</span>
             </a>
-            
-            <a class="desktopIcon" href="#" data-window="welcomeWindow">
-                <img src="images/notepad_icon.png" alt="">
-                <span>Website Project v0.1!</span>
+
+            <a class="desktopIcon" href="#" data-window="anivLock">
+                <img src="images/icons/padlock.png" alt="">
+                <span>Ny &lt;3</span>
             </a>
         </nav>
     </header>
@@ -62,8 +67,44 @@
             </div>
             <div class="resizeGrip" aria-hidden="true"></div>
         </aside>
-    </main>
 
+        <!--anniv lock-->
+        <aside class="infoBox lockBox hidden" id="anivLock" aria-label="Lock">
+            <header class="infoHeader">
+                <img src="images/icons/padlock.png" alt="">
+                <h2>Locked File</h2>
+                <button class="closeBtn" type="button" aria-label="Close">X</button>
+            </header>
+            <form class="lockBody" id="anivForm" autocomplete="off">
+                <div class="lockTop">
+                    <img src="images/icons/padlock.png" alt="">
+                    <p>Please input your password.</p>
+                </div>
+
+                <div class="lockBottom">
+                    <label for="anivPassword">Password:</label>
+                    <input type="text" id="anivPassword" placeholder="Enter password" autocapitalize="off" spellcheck="false">
+                    <div class="lockButtons">
+                        <button class="lockBtn" type="submit">Unlock</button>
+                        <button class="lockBtn" type="button" id="anivHintBtn">Hint</button>
+                    </div>
+                    <p class="lockMessage" id="anivMessage" role="status"></p>
+                </div>
+            </form>
+        </aside>
+        
+        <!--gift!!-->
+        <aside class="infoBox hidden" id="giftWindow" aria-label="Anniv Gift">
+            <header class="infoHeader">
+                <h2>Happy 2 Years baby!!!</h2>
+                <button class="closeBtn" type="button" aria-label="Close">X</button>
+            </header>
+            <div class="infoBody">
+                <p>link to text doc...</p>
+            </div>
+        </aside>
+    </main>
     <script src="js/main.js"></script>
+    <script src="js/gift.js"></script>
 </body>
 </html>
