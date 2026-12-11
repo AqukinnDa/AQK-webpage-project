@@ -64,7 +64,7 @@ lockForm.addEventListener("submit", async function (e) {
 
     try {
         const html = await decryptGift(lockInput.value);
-        giftBody.innerHTML = html;
+        showGift(html);
         lockWindow.classList.add("hidden");
         openWindow(giftWindow);
         lockInput.value = "";
@@ -94,4 +94,40 @@ document.addEventListener("click", function (e) {
     if (e.target.closest('[data-window="anivLock"]')) {
         setTimeout(() => lockInput.focus(), 0);
     }
+});
+
+//gift folder box
+function setupWindow(box) {
+    makeDraggable(box, box.querySelector(".infoHeader"));
+    box.querySelector(".closeBtn").addEventListener("click", () => box.classList.add("hidden"));
+    box.addEventListener("pointerdown", () => bringToFront(box));
+}
+
+function showGift(html) {
+    const holder = document.createElement("div");
+    holder.innerHTML = html;
+
+    holder.querySelectorAll(".infoBox").forEach(function (box) {
+        const old = document.getElementById(box.id);   // in case she unlocks twice
+        if (old) old.remove();
+        desktop.appendChild(box);                      // moves it out of holder
+        setupWindow(box);
+    });
+
+    giftBody.replaceChildren(...holder.childNodes);    // what's left, the file icons
+}
+
+//photo viewer
+document.addEventListener("click", function (e) {
+    const thumb = e.target.closest(".photoThumb");
+    if (!thumb) return;
+
+    const viewer = document.getElementById("photoViewer");
+    const source = thumb.querySelector("img");
+    const big = viewer.querySelector(".photoBody img");
+
+    big.src = source.src;
+    big.alt = source.alt;
+    viewer.querySelector("h2").textContent = thumb.dataset.title + " - Photo Viewer";
+    openWindow(viewer);
 });

@@ -183,7 +183,7 @@
 .lockTop img,
 .lockTop p {
     position: relative;
-    z-index 1;
+    z-index: 1;
 }
 
 .lockTop img {
@@ -225,4 +225,148 @@
     0%, 100% { transform: translateX(0); }
     20%, 60% { transform: translateX(-8px); }
     40%, 80% { transform: translateX(8px); }
+}
+
+/*giftbox*/
+.infoBox.folderBox { width: 620px; }
+
+.folderChrome {
+    margin: 0 6px;
+    border: 1px solid var(--frame-border);
+    border-bottom: 0;
+    background: linear-gradient(#f4f7fb, #dfe7f1);
+}
+.folderNav { display: flex; align-items: center; gap: 6px; padding: 6px; }
+.navBtn {
+    width: 26px; height: 26px; border-radius: 50%;
+    border: 1px solid #7c8ea6;
+    background: linear-gradient(#fff, #cfdbea);
+}
+.addressBar {
+    flex: 1; padding: 3px 8px; font-size: 12px;
+    background: #fff; border: 1px solid #8a9bb0;
+}
+.folderToolbar {
+    display: flex; gap: 16px; padding: 4px 10px; font-size: 12px;
+    border-top: 1px solid #fff; border-bottom: 1px solid #b5c3d6;
+    background: linear-gradient(#f5f8fc, #e3eaf4);
+}
+
+.folderMain {
+    display: flex; flex: 1; min-height: 220px; overflow: hidden;
+    margin: 0 6px;
+    border: 1px solid var(--frame-border);
+    background: #fff;
+}
+.folderSide {
+    width: 130px; padding: 8px; font-size: 12px;
+    display: flex; flex-direction: column; gap: 6px;
+    background: linear-gradient(#fff, #eef3fa);
+    border-right: 1px solid #c5d2e3;
+}
+.folderSide p { margin: 0 0 4px; font-weight: bold; color: #1d3b66; }
+.folderMain .infoBody { margin: 0; border: 0; flex: 1; }
+
+.folderStatus {
+    margin: 0 6px 6px; padding: 4px 8px; font-size: 12px;
+    border: 1px solid var(--frame-border); border-top: 0;
+    background: linear-gradient(#f4f7fb, #dfe7f1);
+}
+
+.fileGrid { display: grid; grid-template-columns: repeat(auto-fill, 96px); gap: 8px; padding: 10px; }
+
+.fileIcon {
+    display: flex; flex-direction: column; align-items: center; gap: 4px;
+    width: 96px; padding: 6px 4px;
+    border: 1px solid transparent; border-radius: 3px;
+    background: none; font: 12px var(--font); cursor: default;
+}
+.fileIcon img { width: 48px; height: 48px; }
+.fileIcon:hover, .fileIcon:focus-visible {
+    background: linear-gradient(#eaf4fd, #cfe5f8);
+    border-color: #a8d0f0;
+}
+
+/*letter box*/
+.infoBox.letterBox {
+    width: 600px;
+    max-height: 60dvh;
+}
+.letterBody { 
+    white-space: pre-wrap; 
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-wrap: anywhere;
+}
+
+/*ny melody theme*/
+.infoBox.melodyTheme {
+    background:
+        linear-gradient(115deg, rgba(255, 255, 255, 0.55) 0 30%, transparent 30%),
+        rgba(244, 192, 209, 0.92);
+    border-color: var(--pink-400);
+}
+
+.melodyTheme {
+    --pink-50: #fbeaf0;
+    --pink-100: #f4c0d1;
+    --pink-200: #ed93b1;
+    --pink-400: #d4537e;
+    --pink-800: #72243e;
+
+    --frame-border: var(--pink-400);
+    --glass-tint: rgba(244, 192, 209, 0.9);
+    --glass-sheen: linear-gradient(115deg, rgba(255, 255, 255, 0.55) 0 30%, transparent 30%);
+}
+
+.melodyTheme .infoHeader h2 { color: var(--pink-800); text-shadow: 0 0 6px #fff; }
+
+.melodyTheme .closeBtn { background: var(--pink-400); border-color: #993556; color: #fff; }
+.melodyTheme .closeBtn:hover { background: #e0678f; }
+
+.melodyTheme .infoBody { color: var(--pink-800); }
+
+.melodyTheme .folderChrome,
+.melodyTheme .folderToolbar,
+.melodyTheme .folderSide,
+.melodyTheme .folderStatus { background: var(--pink-50); color: var(--pink-800); }
+
+.melodyTheme .folderToolbar { border-bottom-color: var(--pink-200); }
+.melodyTheme .folderSide { border-right-color: var(--pink-100); }
+.melodyTheme .folderSide p { color: #993556; }
+
+.melodyTheme .addressBar { border-color: var(--pink-200); color: var(--pink-800); }
+.melodyTheme .navBtn { background: #fff; border-color: var(--pink-200); color: #993556; }
+
+.melodyTheme .fileIcon { color: var(--pink-800); }
+.melodyTheme .fileIcon:hover,
+.melodyTheme .fileIcon:focus-visible { background: var(--pink-50); border-color: var(--pink-200); }
+
+
+/**photo box**/
+.photoGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 8px;
+}
+
+.photoGrid .photoThumb {
+    padding: 0;
+    aspect-ratio: 1;
+    border: 1px solid var(--frame-border);
+    background: none;
+    cursor: pointer;
+}
+
+.photoGrid .photoThumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photoGrid .photoThumb:hover,
+.photoGrid .photoThumb:focus-visible {
+    outline: 2px solid #ed93b1;
 }
